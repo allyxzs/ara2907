@@ -1,0 +1,16 @@
+# ARA 2907 — local-first garden chronicler: keep personal data out of git
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+coverage/
+dist/
+# Diary entries, family notes and photos stay local
+diary*.json
+private-notes/
+photos-private/
+*.local.md
